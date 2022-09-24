@@ -4,6 +4,10 @@ Randomizer is an open-source project under the MIT license for the .NET platform
 
 The library is built on .NET (6.0 an upwards).
 
+## Getting the Code
+
+As this is a very small and simple project, all code is available via the _main/master_ branch.
+
 ## Getting Started
 
 1. Clone the repository
@@ -16,7 +20,3 @@ The Randomizer is a small-scale library, so I'm not really anticipating other co
 ## Licenses
 
 The Randomizer project uses the [MIT](https://github.com/putridparrot/PutridParrot.Randomizer/blob/master/LICENSE) license for all it's code.
-
-## Getting the Code
-
-As this is a very small and simple project, all code is available via the _main/master_ branch.
